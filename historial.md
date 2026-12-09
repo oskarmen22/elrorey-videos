@@ -11,3 +11,4 @@
 - 2026-12-08 — Conmemoración: Inmaculada Concepción (dogma 1854, Lourdes 1858, Catedral de Mazatlán) — 65.4 s — videos/2026-12-08-inmaculada-concepcion.mp4
 - 2026-12-08 — Videojuegos: Nintendo empezó vendiendo cartas hanafuda (1889), taxis/arroz instantáneo, Ultra Hand, Color TV-Game, Game & Watch — 74.3 s — videos/2026-12-08-nintendo-empezo-con-cartas.mp4
 - 2026-12-08 — Homenaje (imagen, no video): muerte de Frank Miller (1957–2026), publicado a pedido de Oscar — videos/2026-12-08-frank-miller-homenaje.png
+- 2026-12-08 — Homenaje (video): muerte de Frank Miller — Daredevil/Elektra, Dark Knight Returns, Año Uno, Sin City, 300, memorias, nuevo Sin City — 80.0 s — videos/2026-12-08-frank-miller-homenaje.mp4
