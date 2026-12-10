@@ -13,3 +13,5 @@
 - 2026-12-08 — Homenaje (imagen, no video): muerte de Frank Miller (1957–2026), publicado a pedido de Oscar — videos/2026-12-08-frank-miller-homenaje.png
 - 2026-12-08 — Homenaje (video): muerte de Frank Miller — Daredevil/Elektra, Dark Knight Returns, Año Uno, Sin City, 300, memorias, nuevo Sin City — 80.0 s — videos/2026-12-08-frank-miller-homenaje.mp4
 - 2026-12-09 — Curiosidades: la nochebuena no es flor y es mexicana (cuetlaxóchitl, brácteas, flor de guerreros mexicas, Poinsett 1828, 12 dic Poinsettia Day, 14 h de oscuridad, mito del veneno/estudio Ohio) — 79.4 s — videos/2026-12-09-nochebuena-es-mexicana.mp4
+- 2026-12-10 — Conmemoración: Día del Payaso en México (10 dic; internacional 5 nov; "payaso" de pagliaccio/paglia=paja y el colchón; Joseph Grimaldi 1778 y "Joey"; Cepillín empezó como dentista, TV 1977) — 69.9 s — videos/2026-12-10-dia-del-payaso.mp4
+- 2026-12-10 — Leyendas: la Mulata de Córdoba (barco dibujado con carbón, Inquisición/San Juan de Ulúa, "solo le falta navegar", sin pruebas de que existiera, paralelo con la Tatuana de Guatemala) — 76.6 s — videos/2026-12-10-mulata-de-cordoba.mp4
