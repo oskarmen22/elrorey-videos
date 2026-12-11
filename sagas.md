@@ -12,18 +12,11 @@ Una saga por semana, de lunes a sábado, 8:30 pm (ver CLAUDE.md).
 5. Vie 18 — Leonardo da Vinci: escribía sus notas en espejo
 6. Sáb 19 — Dalí (final): las fotos paseando un oso hormiguero en París
 
-## Siguiente saga (ya elegida por Oscar)
+## Siguiente saga (21-26 dic 2026): PENDIENTE
 
-### Saga de películas navideñas (21-26 dic 2026) — idea "SAGA: Películas navideñas" en Buffer
-Una película por episodio. Sin pósters, escenas, fotos de actores, música ni personajes (solo íconos propios).
-1. Lun 21 — Mi pobre angelito (1990)
-2. Mar 22 — El Grinch (2000)
-3. Mié 23 — Elf (2003)
-4. Jue 24 — Milagro en la calle 34 (1947)
-5. Vie 25 — El extraño mundo de Jack (1993)
-6. Sáb 26 — Qué bello es vivir (1946) (final)
-
-El domingo 20 dic NO hay que elegir saga: ya está esta. El domingo 27 dic se elige la del 28 dic-2 ene.
+Oscar quiere que la saga de esa semana sea de tema NAVIDEÑO, pero todavía no elige cuál.
+⚠️ IGNORA la idea de Buffer "SAGA: Películas navideñas (21-26 dic 2026)": Oscar la canceló (era solo para ver cómo quedaría).
+El domingo 20 dic: si hay otra idea "SAGA:" en Buffer, úsala; si no, elige una saga navideña y avísale a Oscar con sus 6 episodios.
 
 ## Sagas ya hechas
 (ninguna todavía)
