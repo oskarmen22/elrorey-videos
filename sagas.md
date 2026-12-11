@@ -12,11 +12,19 @@ Una saga por semana, de lunes a sábado, 8:30 pm (ver CLAUDE.md).
 5. Vie 18 — Leonardo da Vinci: escribía sus notas en espejo
 6. Sáb 19 — Dalí (final): las fotos paseando un oso hormiguero en París
 
-## Siguiente saga (21-26 dic 2026): PENDIENTE
+## Siguiente saga (ya elegida por Oscar)
 
-Oscar quiere que la saga de esa semana sea de tema NAVIDEÑO, pero todavía no elige cuál.
-⚠️ IGNORA la idea de Buffer "SAGA: Películas navideñas (21-26 dic 2026)": Oscar la canceló (era solo para ver cómo quedaría).
-El domingo 20 dic: si hay otra idea "SAGA:" en Buffer, úsala; si no, elige una saga navideña y avísale a Oscar con sus 6 episodios.
+### Antología navideña (21-26 dic 2026) — idea "SAGA: Antología navideña … VERSIÓN FINAL" en Buffer
+⚠️ IGNORA la idea "SAGA: Películas navideñas (21-26 dic 2026)": está cancelada.
+Sin pósters, escenas, fotos de actores, música ni personajes de películas (solo íconos propios).
+1. Lun 21 — Mi pobre angelito (1990)
+2. Mar 22 — El árbol artificial: lo hizo una fábrica de cepillos de baño
+3. Mié 23 — El número equivocado de Santa (1955)
+4. Jue 24 — La tregua de Navidad de 1914 (Nochebuena)
+5. Vie 25 — El Grinch (2000) (Navidad)
+6. Sáb 26 — ¿Duro de matar es navideña? (final, debate)
+
+El domingo 20 dic NO hay que elegir saga: ya está esta. El domingo 27 dic se elige la del 28 dic-2 ene.
 
 ## Sagas ya hechas
 (ninguna todavía)
