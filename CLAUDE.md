@@ -32,3 +32,29 @@ Mínimo absoluto: 62.0 s. Máximo: 90 s.
    Revisa también que voz y música lleguen hasta el final.
 3. En historial.md anota también la duración en segundos de cada video.
 4. En el mensaje final a Oscar, di la duración final de cada video.
+
+## Saga semanal (decidido por Oscar el 11 dic 2026)
+
+Cada semana hay una SAGA: una serie de 6 episodios sobre un mismo tema, uno diario de lunes a sábado.
+
+- Es un video EXTRA: no reemplaza el tema normal del día. Se programa a las **8:30 pm** en TikTok y Facebook.
+- Duración: 62 a 70 s, como todo lo demás (reglas de arriba). Cada episodio: 3-4 datos curiosos verificados de su tema.
+- Cada episodio empieza diciendo "Saga de [tema], episodio N: [nombre]" y termina con un adelanto del siguiente
+  ("Mañana, …") y "Sígueme en ElRorey para el siguiente episodio". El sábado es el episodio final: pregunta
+  "¿Qué saga quieren la próxima semana?".
+- Misma estética en los 6 episodios (que se note que son serie): mismo título "SAGA DE …" arriba y el número de episodio.
+- El archivo `sagas.md` guarda la saga en curso con sus 6 episodios y la lista de sagas ya hechas (no repetir).
+
+### Qué hacer cada día
+- **Domingo** (después de los videos del día): elige la saga de la semana que empieza mañana y escríbela en `sagas.md`
+  (tema y los 6 episodios con el dato principal de cada uno). Si en Buffer hay una idea cuyo título empiece con
+  "SAGA:", usa ese tema. Si no, elige tú uno variado y atractivo (inventores, misterios del mundo, animales
+  increíbles, consolas, historia de Sinaloa, mitos, etc.), apoyándote en las métricas de Buffer y en lo que la gente
+  pidió en comentarios si lo sabes. En el mensaje final a Oscar dile cuál es la saga y sus 6 episodios para que
+  pueda cambiarla.
+- **Lunes a sábado**: lee `sagas.md` y haz el episodio del día además del video normal. Si en Buffer hay una idea
+  "TEMA: Saga …" con fecha de hoy, esa manda (como la Saga de pintores del 14-19 dic).
+- Las mismas prohibiciones de siempre: nada de fotos o retratos de personas reales, obras de arte con derechos,
+  violencia gráfica; temas políticos neutrales; un episodio religioso cuenta para el límite de 2 por semana.
+- Cada episodio se anota en `historial.md` con su duración, y al final de la semana se marca la saga como hecha en `sagas.md`.
+- Hay más publicaciones por día: si Buffer llega a su límite de 10 programadas, avísale a Oscar.
