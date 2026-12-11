@@ -2,6 +2,7 @@
 
 > IMPORTANTE (8 dic 2026): todos los videos deben durar MÁS DE 61 SEGUNDOS (mínimo 62 s).
 > Lee CLAUDE.md en este repositorio: sus reglas de duración reemplazan las del prompt.
+> NOTA (11 dic 2026): los episodios de "Saga de pintores" (14-19 dic, ideas TEMA en Buffer) dicen "30-45 s", pero deben durar 62 a 70 s como todo lo demás: agrega 2-3 datos curiosos verificados más de cada pintor.
 
 - 2026-12-06 — Religión: Juan el Bautista comiendo langostas (2.º domingo de Adviento)
 - 2026-12-06 — Chistes: "¿Qué le dijo el cero al ocho?", "¿Qué le dijo un techo a otro?", "¿Qué le dijo la luna al sol?"
