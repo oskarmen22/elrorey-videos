@@ -5,7 +5,7 @@ Una saga por semana, de lunes a sábado, 8:30 pm (ver CLAUDE.md).
 ## Saga en curso
 
 ### Saga de pintores (14-19 dic 2026) — ideas "TEMA: Saga de pintores" en Buffer
-1. Lun 14 — Van Gogh: unas 900 obras en 10 años y casi no vendió ninguna en vida
+1. Lun 14 — Van Gogh: unas 900 obras en 10 años y casi no vendió ninguna en vida ✅ hecho (70.0 s)
 2. Mar 15 — Frida Kahlo: empezó a pintar en cama tras un accidente; espejo arriba de la cama y sus autorretratos
 3. Mié 16 — Miguel Ángel: pintó la Capilla Sixtina de pie en andamios, no acostado
 4. Jue 17 — Picasso: lo interrogó la policía por el robo de la Mona Lisa (1911); era inocente
