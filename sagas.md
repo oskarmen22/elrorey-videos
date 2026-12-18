@@ -9,7 +9,7 @@ Una saga por semana, de lunes a sábado, 8:30 pm (ver CLAUDE.md).
 2. Mar 15 — Frida Kahlo: empezó a pintar en cama tras un accidente; espejo arriba de la cama y sus autorretratos ✅ hecho (69.2 s)
 3. Mié 16 — Miguel Ángel: pintó la Capilla Sixtina de pie en andamios, no acostado ✅ hecho (68.4 s)
 4. Jue 17 — Picasso: lo interrogó la policía por el robo de la Mona Lisa (1911); era inocente ✅ hecho (69.2 s)
-5. Vie 18 — Leonardo da Vinci: escribía sus notas en espejo
+5. Vie 18 — Leonardo da Vinci: escribía sus notas en espejo ✅ hecho (68.1 s)
 6. Sáb 19 — Dalí (final): las fotos paseando un oso hormiguero en París
 
 ## Siguiente saga (ya elegida por Oscar)
