@@ -10,7 +10,9 @@ Una saga por semana, de lunes a sábado, 8:30 pm (ver CLAUDE.md).
 3. Mié 16 — Miguel Ángel: pintó la Capilla Sixtina de pie en andamios, no acostado ✅ hecho (68.4 s)
 4. Jue 17 — Picasso: lo interrogó la policía por el robo de la Mona Lisa (1911); era inocente ✅ hecho (69.2 s)
 5. Vie 18 — Leonardo da Vinci: escribía sus notas en espejo ✅ hecho (68.1 s)
-6. Sáb 19 — Dalí (final): las fotos paseando un oso hormiguero en París
+6. Sáb 19 — Dalí (final): las fotos paseando un oso hormiguero en París ✅ hecho (69.9 s)
+
+✅ SAGA TERMINADA el 19 dic 2026.
 
 ## Siguiente saga (ya elegida por Oscar)
 
@@ -27,4 +29,4 @@ Sin pósters, escenas, fotos de actores, música ni personajes de películas (so
 El domingo 20 dic NO hay que elegir saga: ya está esta. El domingo 27 dic se elige la del 28 dic-2 ene.
 
 ## Sagas ya hechas
-(ninguna todavía)
+- Saga de pintores (14-19 dic 2026): Van Gogh, Frida Kahlo, Miguel Ángel, Picasso, Da Vinci, Dalí
