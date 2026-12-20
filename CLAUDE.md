@@ -1,0 +1,60 @@
+# Reglas de ElRorey (decididas por Oscar — tienen prioridad)
+
+## Duración mínima: MÁS DE 1 MINUTO (actualizado 8 dic 2026)
+
+TikTok solo paga (Programa Creator Rewards) videos de 1 minuto o más. Oscar decidió que
+TODOS los videos duren más de 61 segundos. Estas reglas REEMPLAZAN las duraciones que diga
+el prompt de la tarea programada ("45 a 60 segundos", "30 a 45 segundos", "35 a 50 segundos"):
+
+| Tipo de video | Duración |
+|---|---|
+| Tema normal del día | 65 a 75 s (meta ~70 s; con rate '+13%' ≈ 190-220 palabras) |
+| Conmemoración | 62 a 70 s (origen + 2-3 datos curiosos verificados + felicitación) |
+| Chistes (sábado) | 62 a 75 s, con 5 chistes (6 si no alcanza). Gancho: "Cinco chistes para mandarle a tu compa. El último es el mejor" |
+
+Mínimo absoluto: 62.0 s. Máximo: 90 s.
+
+### Cómo llegar a la duración
+- Con CONTENIDO real: otro dato verificado, más contexto, un giro más, un chiste más.
+- NUNCA con silencio, pantallas congeladas, voz más lenta (no bajes el rate '+13%') ni relleno vacío.
+- Estructura del tema normal: gancho (0-3 s) → contexto (hasta ~15 s) → 3-4 datos o giros, cada uno
+  con su escena → remate sorprendente → cierre "Sígueme en ElRorey".
+- Antes de grabar, cuenta las palabras del guion: si son menos de 190, agrega otro dato verificado.
+- Cambia de escena o de elemento visual cada 4-6 s para que el minuto no se sienta lento.
+- La música de fondo debe durar todo el video.
+
+### Comprobaciones obligatorias
+1. Después de generar el audio: suma la duración. Si narración + cierre < 62 s, no renderices:
+   agrega contenido, genera solo el audio nuevo con la misma voz y vuelve a medir.
+2. Antes de subir a GitHub/Buffer: mide el MP4 final con
+   `ffprobe -v error -show_entries format=duration -of csv=p=0 VIDEO.mp4`.
+   Si da menos de 62.0 o más de 90, NO lo subas ni lo programes: corrige y vuelve a renderizar.
+   Revisa también que voz y música lleguen hasta el final.
+3. En historial.md anota también la duración en segundos de cada video.
+4. En el mensaje final a Oscar, di la duración final de cada video.
+
+## Saga semanal (decidido por Oscar el 11 dic 2026)
+
+Cada semana hay una SAGA: una serie de 6 episodios sobre un mismo tema, uno diario de lunes a sábado.
+
+- Es un video EXTRA: no reemplaza el tema normal del día. Se programa a las **8:30 pm** en TikTok y Facebook.
+- Duración: 62 a 70 s, como todo lo demás (reglas de arriba). Cada episodio: 3-4 datos curiosos verificados de su tema.
+- Cada episodio empieza diciendo "Saga de [tema], episodio N: [nombre]" y termina con un adelanto del siguiente
+  ("Mañana, …") y "Sígueme en ElRorey para el siguiente episodio". El sábado es el episodio final: pregunta
+  "¿Qué saga quieren la próxima semana?".
+- Misma estética en los 6 episodios (que se note que son serie): mismo título "SAGA DE …" arriba y el número de episodio.
+- El archivo `sagas.md` guarda la saga en curso con sus 6 episodios y la lista de sagas ya hechas (no repetir).
+
+### Qué hacer cada día
+- **Domingo** (después de los videos del día): elige la saga de la semana que empieza mañana y escríbela en `sagas.md`
+  (tema y los 6 episodios con el dato principal de cada uno). Si en Buffer hay una idea cuyo título empiece con
+  "SAGA:", usa ese tema. Si no, elige tú uno variado y atractivo (inventores, misterios del mundo, animales
+  increíbles, consolas, historia de Sinaloa, mitos, etc.), apoyándote en las métricas de Buffer y en lo que la gente
+  pidió en comentarios si lo sabes. En el mensaje final a Oscar dile cuál es la saga y sus 6 episodios para que
+  pueda cambiarla.
+- **Lunes a sábado**: lee `sagas.md` y haz el episodio del día además del video normal. Si en Buffer hay una idea
+  "TEMA: Saga …" con fecha de hoy, esa manda (como la Saga de pintores del 14-19 dic).
+- Las mismas prohibiciones de siempre: nada de fotos o retratos de personas reales, obras de arte con derechos,
+  violencia gráfica; temas políticos neutrales; un episodio religioso cuenta para el límite de 2 por semana.
+- Cada episodio se anota en `historial.md` con su duración, y al final de la semana se marca la saga como hecha en `sagas.md`.
+- Hay más publicaciones por día: si Buffer llega a su límite de 10 programadas, avísale a Oscar.
