@@ -19,7 +19,8 @@ Una saga por semana, de lunes a sábado, 8:30 pm (ver CLAUDE.md).
 ### Antología navideña (21-26 dic 2026) — idea "SAGA: Antología navideña … VERSIÓN FINAL" en Buffer
 ⚠️ IGNORA la idea "SAGA: Películas navideñas (21-26 dic 2026)": está cancelada.
 Sin pósters, escenas, fotos de actores, música ni personajes de películas (solo íconos propios).
-1. Lun 21 — Mi pobre angelito (1990)
+ESTÉTICA DE LA SERIE (usar igual en los 6): fondo azul noche con degradado a morado y nieve cayendo; franja roja arriba con borde de picos, "SAGA" en dorado y "ANTOLOGÍA NAVIDEÑA" en blanco; píldora verde "EPISODIO N" a la izquierda debajo; títulos en dorado con contorno oscuro; cajas roja/verde para datos; música de campanitas. Voz: "Antología navideña, episodio N: …".
+1. Lun 21 — Mi pobre angelito (1990) ✅ hecho (68.5 s)
 2. Mar 22 — El árbol artificial: lo hizo una fábrica de cepillos de baño
 3. Mié 23 — El número equivocado de Santa (1955)
 4. Jue 24 — La tregua de Navidad de 1914 (Nochebuena)
