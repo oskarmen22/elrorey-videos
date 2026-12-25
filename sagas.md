@@ -24,7 +24,7 @@ ESTÉTICA DE LA SERIE (usar igual en los 6): fondo azul noche con degradado a mo
 2. Mar 22 — El árbol artificial: lo hizo una fábrica de cepillos de baño ✅ hecho (69.4 s; se aclaró que lo de Addis es un mito según el museo Hagley)
 3. Mié 23 — El número equivocado de Santa (1955) ✅ hecho (69.6 s; se aclaró que la historia se fue adornando)
 4. Jue 24 — La tregua de Navidad de 1914 (Nochebuena) ✅ hecho (69.9 s)
-5. Vie 25 — El Grinch (2000) (Navidad)
+5. Vie 25 — El Grinch (2000) (Navidad) ✅ hecho (69.0 s)
 6. Sáb 26 — ¿Duro de matar es navideña? (final, debate)
 
 El domingo 20 dic NO hay que elegir saga: ya está esta. El domingo 27 dic se elige la del 28 dic-2 ene.
