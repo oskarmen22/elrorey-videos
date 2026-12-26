@@ -71,3 +71,13 @@ Aplica cuando Oscar PIDA un video 3D hecho en Blender. No cambia los videos diar
 3. Con esa imagen se modela y se anima en Blender.
 4. Si la sesión no tiene acceso a la PC (por ejemplo, en la nube), dale a Oscar el prompt completo, listo para pegar en Gemini, y espera a que mande la imagen.
 5. Antes de entregar, revisa cuadro por cuadro que al animar ninguna pieza atraviese a otra que no deba.
+
+## Guía de animación (decidido por Oscar el 26 dic 2026)
+
+`guias/animacion-3d.md` es para hacer los videos que se publican en las redes de ElRorey.
+
+- **En todo video con personajes animados** (diarios, saga y los que pida Oscar, en 2D o 3D): antes de animar, lee de la guía
+  "Poses", "Movimiento", "Cara y voz" y "Para los videos de ElRorey", y al terminar pasa lo que aplique de "Revisión antes de entregar".
+- **Si la escena es 3D en Blender**: sigue la guía completa y usa las herramientas de `guias/3d/` (ver su `README.md`),
+  además de las reglas de la sección anterior.
+- La guía no cambia la duración, el formato ni el estilo de los videos diarios.
