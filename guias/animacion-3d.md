@@ -191,6 +191,15 @@ El gancho va en los primeros 3 segundos, y el 3D completo se reserva para las es
 
 **Tiempo de render** aquí, sin tarjeta de video, en 1080x1920 [P]: con un proceso y 8 muestras, unos 15 segundos por cuadro; con dos procesos y 16 muestras, unos 78. Si se usa SheepIt desde la PC: empacar las texturas en el archivo y no subir trabajos de clientes [V].
 
+## Videos de referencia
+
+Ideas vistas en videos; sirven de inspiración y no son obligatorias.
+
+- [Demo de zapatos en Unity](https://www.facebook.com/share/v/1EQYS34k4S/), de Sakura Rabbit, compartida por 80 Level:
+    - Las cosas llegan por partes: primero el pie y después la correa, que se mece antes de acomodarse.
+    - Cámara quieta, fondo liso y reflejo en el piso: la atención va al movimiento y los pies no flotan.
+    - Tela delgada: de frente deja ver más y en las orillas se oscurece. En Blender se podría imitar; no está probado.
+
 ## Fuentes
 
 Las reglas con las letras de abajo se toman de la guía «Guía para animar a la gatita», del chat «Conectores MCP para software de animación». Son las notas de ese chat: **yo no leí esos libros**.
