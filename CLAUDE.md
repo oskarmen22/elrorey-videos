@@ -58,3 +58,16 @@ Cada semana hay una SAGA: una serie de 6 episodios sobre un mismo tema, uno diar
   violencia gráfica; temas políticos neutrales; un episodio religioso cuenta para el límite de 2 por semana.
 - Cada episodio se anota en `historial.md` con su duración, y al final de la semana se marca la saga como hecha en `sagas.md`.
 - Hay más publicaciones por día: si Buffer llega a su límite de 10 programadas, avísale a Oscar.
+
+## Videos 3D en Blender (decidido por Oscar el 25 dic 2026)
+
+Aplica cuando Oscar PIDA un video 3D hecho en Blender. No cambia los videos diarios automáticos.
+
+1. Primero se hace la imagen de referencia en **Gemini, en la PC de Oscar**.
+2. El prompt para Gemini lleva lo que Oscar quiere hacer, seguido de este texto tal cual:
+
+   > Estilo render 3D limpio para videojuegos (mid-poly), con sombreado suave (smooth shading) sin facetas ni polígonos visibles. Superficies lisas y materiales semi-mate sin microtexturas ni pelaje hiperrealista. Proporciones estilizadas y formas redondeadas. Iluminación suave de estudio, fondo gris claro liso, pose neutra en A-pose, hoja de referencia con vista frontal y lateral.
+
+3. Con esa imagen se modela y se anima en Blender.
+4. Si la sesión no tiene acceso a la PC (por ejemplo, en la nube), dale a Oscar el prompt completo, listo para pegar en Gemini, y espera a que mande la imagen.
+5. Antes de entregar, revisa cuadro por cuadro que al animar ninguna pieza atraviese a otra que no deba.
