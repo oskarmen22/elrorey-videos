@@ -81,3 +81,37 @@ Aplica cuando Oscar PIDA un video 3D hecho en Blender. No cambia los videos diar
 - **Si la escena es 3D en Blender**: sigue la guía completa y usa las herramientas de `guias/3d/` (ver su `README.md`),
   además de las reglas de la sección anterior.
 - La guía no cambia la duración, el formato ni el estilo de los videos diarios.
+
+## Animación nueva y estilos variados (decidido por Oscar el 27 dic 2026)
+
+Oscar pidió usar las herramientas de animación nuevas en los videos, variar el estilo y mejorar animaciones y dibujos.
+Aplica a TODOS los videos diarios (tema normal, saga, conmemoración y chistes).
+
+- **Herramienta:** carga la skill `animation-studio` (herramienta Skill) y sigue `guias/2d/README.md`. El ejemplo base
+  es `guias/2d/ejemplo-12-uvas/` (27 dic 2026). Ya no se hacen los videos con dibujos planos de PIL.
+- **La voz no cambia:** edge-tts con Jorge y las reglas de voz del prompt (`guias/2d/tts.py` y `audio.py`). El audio
+  mezclado va como `out/music.wav` del proyecto. NUNCA uses las voces del engine (espeak, kokoro, piper, say).
+- **Estilo distinto cada día.** Anota en historial.md el estilo usado y no repitas el mismo dos días seguidos.
+  Guía por categoría (se puede variar):
+  | Categoría | Estilos |
+  |---|---|
+  | Historia de México | `paper` con tonos sepia, `watercolor` |
+  | Videojuegos | `pixel` |
+  | Curiosidades | `chalk` (pizarrón), `flat`, `paper` |
+  | Leyendas y misterios | `neon` oscuro, `paper` nocturno con luz de vela |
+  | Culiacán | `watercolor` cálido, `paper` |
+  | Religión | `watercolor` suave y luminoso |
+  | Chistes | `paper` o `flat` festivo, con personajes que actúan cada chiste |
+  | Saga | un solo estilo para los 6 episodios, elegido el domingo y anotado en `sagas.md` |
+- **Mejores dibujos y animación:**
+  - Personajes inventados que actúan (`Ch.person`, animales, objetos con cara), con las reglas de `guias/animacion-3d.md`
+    ("Poses", "Movimiento", "Cara y voz"): poses asimétricas, impulso antes de cada acción, aplastar y estirar,
+    parpadeo, nunca todo congelado.
+  - Cambio de escena o de elemento cada 4-6 s, con transiciones de `Shots` y movimientos de cámara.
+  - El gancho se mueve desde el primer cuadro.
+- **Revisión:** antes del render completo saca `stills` de cada escena y míralos (texto legible, nada tapado,
+  nada en el 22 % de abajo salvo subtítulos). Al terminar pasa lo que aplique de "Revisión antes de entregar".
+- **3D en Blender (`guias/3d/`):** opcional, solo para un gancho corto (3-4 s), si da el tiempo y hay modelo listo
+  (unos 15 s por cuadro en la nube). Los videos 3D completos siguen siendo solo cuando Oscar los pida.
+- Siguen todas las prohibiciones de siempre: nada de personas reales, logos, personajes o arte con derechos,
+  ni documentos o titulares inventados que parezcan reales.
