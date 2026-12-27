@@ -315,3 +315,105 @@ def edificio_reloj(loc=(0, 4.2, 0), hora=11.98, pared='#D9805F', pared2='#C46C52
     bpy.ops.mesh.primitive_cone_add(vertices=4, radius1=1.6, depth=1.2, location=(x, y, z + 6.4), rotation=(0, 0, math.pi / 4)); _fin(bpy.context.object, mat(techo, 0.5), 0.03)
     cilindro((x, y, z + 7.3), 0.04, 0.8, '#1A1412'); esfera((x, y, z + 7.75), 0.22, '#E8B23C', rough=0.3)
     reloj((x, y - 1.02, z + 4.55), 0.68, int(hora), (hora % 1) * 60, cornisa)
+
+# ---------------- elenco fijo de ElRorey (personajes inventados) ----------------
+def _pegar(raiz, objs):
+    bpy.context.view_layer.update()
+    for o in objs: o.parent = raiz; o.matrix_parent_inverse = raiz.matrix_world.inverted()
+def _nuevos(antes): return [o for o in bpy.data.objects if o not in antes]
+ELENCO = {
+    'abuelo': dict(piel='#C68A5C', ropa='#B5413A', chaleco='#7A2A24', pantalon='#5B4636', pelo='#EDEDED', bigote=True, gorro='sombrero', gorro_color='#E3C98A', alto=0.95),
+    'senora': dict(piel='#C98E62', ropa='#3D7A74', prenda='vestido', pelo='#2A1A12', peinado='chongo', alto=0.92),
+    'nino': dict(piel='#D9A57A', ropa='#D8433A', pantalon='#2E4A7A', pelo='#2A1C14', gorro='gorra', gorro_color='#2E6AB8', alto=0.7),
+    'nina': dict(piel='#E3B48C', ropa='#F2ECE0', prenda='overol', chaleco='#4D6FA8', pantalon='#4D6FA8', pelo='#3A2214', peinado='largo', lentes=True, alto=0.72),
+    'campesino': dict(piel='#B97B50', ropa='#EFE6D2', pantalon='#EFE6D2', pelo='#1E1410', bigote=True, gorro='sombrero', gorro_color='#D9BD7A', alto=1.0),
+    'cientifica': dict(piel='#F1C9A5', ropa='#F7F7F4', prenda='vestido', pelo='#5A3A28', peinado='chongo', lentes=True, alto=0.95),
+    'caballero': dict(piel='#F1C9A5', ropa='#26324F', prenda='saco', chaleco='#B03040', pantalon='#1E2638', pelo='#3B2A20', bigote=True, gorro='copa', gorro_color='#1A1A1A', alto=1.0),
+}
+def personaje(clave, pos=(0, 0, 0), cara='feliz', brazos=('abajo', 'abajo'), giro=0.0, salto=0.0, inclina=0.0, mira=(0, 0), nombre=None):
+    """Un miembro del elenco fijo con sus accesorios (rebozo, delantal, mochila, paliacate, bata, tabla, trenzas)."""
+    p = dict(ELENCO[clave]); s = p.pop('alto', 1.0); x0, y0, z0 = pos; z = z0 + salto
+    antes = set(bpy.data.objects)
+    r = muneco(nombre or clave, pos, alto=s, cara=cara, brazos=brazos, salto=salto, mira=mira, **p)
+    raiz = r['raiz']; antes2 = set(bpy.data.objects)
+    if clave == 'senora':
+        capsula((x0 - 0.42 * s, y0 - 0.05 * s, z + 1.42 * s), (x0 + 0.42 * s, y0 - 0.05 * s, z + 1.42 * s), 0.16 * s, '#7B4B94')
+        capsula((x0 + 0.38 * s, y0 - 0.1 * s, z + 1.4 * s), (x0 + 0.45 * s, y0 - 0.2 * s, z + 0.7 * s), 0.1 * s, '#7B4B94')
+        caja((x0, y0 - 0.44 * s, z + 0.85 * s), (0.5 * s, 0.04 * s, 0.6 * s), '#FFFFFF', 0.04)
+    if clave == 'nino':
+        caja((x0, y0 + 0.42 * s, z + 1.1 * s), (0.55 * s, 0.3 * s, 0.65 * s), '#F2B84B', 0.08)
+    if clave == 'nina':
+        for sx in (-1, 1): capsula((x0 + sx * 0.36 * s, y0 + 0.05 * s, z + 1.85 * s), (x0 + sx * 0.42 * s, y0 - 0.05 * s, z + 1.2 * s), 0.07 * s, ELENCO['nina']['pelo'])
+    if clave in ('campesino', 'abuelo'):
+        bpy.ops.mesh.primitive_torus_add(major_radius=0.2 * s, minor_radius=0.05 * s, location=(x0, y0, z + 1.55 * s)); _fin(bpy.context.object, mat('#C8302C', 0.7))
+    if clave == 'cientifica':
+        caja((x0 + 0.5 * s, y0 - 0.25 * s, z + 1.0 * s), (0.3 * s, 0.04 * s, 0.4 * s), '#B9824A', 0.02)
+        caja((x0, y0 - 0.38 * s, z + 1.2 * s), (0.12 * s, 0.03 * s, 0.2 * s), '#6FA8DC', 0.01)
+    _pegar(raiz, _nuevos(antes2)); raiz.rotation_euler = (0, inclina, giro); return r
+
+# ---------------- utilería de la saga "Lo que el mundo le debe a México" ----------------
+def jicara_chocolate(loc, s=1.0):
+    x, y, z = loc
+    esfera((x, y, z + 0.25 * s), 0.45 * s, '#7A4A22', (1, 1, 0.55), rough=0.5)
+    cilindro((x, y, z + 0.47 * s), 0.38 * s, 0.04 * s, '#5A2E14', bevel=0.01)
+    for k in range(9):
+        a = k / 9 * math.tau; esfera((x + math.cos(a) * 0.2 * s, y + math.sin(a) * 0.2 * s, z + 0.5 * s), 0.08 * s, '#C79A6B', (1, 1, 0.5))
+def molinillo(loc, s=1.0, inclina=0.5):
+    x, y, z = loc
+    capsula((x, y, z), (x + math.sin(inclina) * 1.1 * s, y, z + math.cos(inclina) * 1.1 * s), 0.04 * s, '#B9824A')
+    for k in range(3): cilindro((x + math.sin(inclina) * (0.1 + k * 0.12) * s, y, z + math.cos(inclina) * (0.1 + k * 0.12) * s), 0.12 * s, 0.07 * s, '#A06A38', rot=(0, inclina, 0))
+def mazorca_cacao_abierta(loc, s=1.0):
+    x, y, z = loc
+    o = esfera((x - 0.2 * s, y, z + 0.25 * s), 0.3 * s, '#C46A28', (0.8, 0.8, 1.35), rough=0.6); o.rotation_euler = (0, 1.2, 0)
+    o = esfera((x + 0.45 * s, y, z + 0.18 * s), 0.3 * s, '#D88A3C', (0.8, 0.8, 1.35), rough=0.6); o.rotation_euler = (0, 1.9, 0)
+    for k in range(10): esfera((x + 0.1 * s + (k % 5) * 0.09 * s, y - 0.05 * s, z + 0.35 * s + (k // 5) * 0.08 * s), 0.06 * s, '#F2E4C8', (1, 1, 1.3))
+def chicozapote(loc, s=1.0):
+    x, y, z = loc
+    cilindro((x, y, z + 1.6 * s), 0.35 * s, 3.2 * s, '#8A5A3A', bevel=0.05)
+    for k in range(6):   # cortes en zigzag
+        zz = z + 0.6 * s + k * 0.38 * s; sx = 1 if k % 2 else -1
+        capsula((x - 0.33 * s, y - 0.22 * s, zz), (x + 0.33 * s, y - 0.22 * s, zz + sx * 0.2 * s), 0.035 * s, '#F4EEDC')
+    caja((x, y - 0.5 * s, z + 0.2 * s), (0.4 * s, 0.4 * s, 0.4 * s), '#7A8A9A', 0.05)
+    for dx, dz, r in ((0, 3.7, 1.3), (-1.0, 3.2, 0.9), (1.0, 3.3, 0.95), (0, 4.4, 0.8)): esfera((x + dx * s, y, z + dz * s), r * s, '#2F7A3A', rough=0.8)
+def vainilla(loc, s=1.0):
+    x, y, z = loc
+    cilindro((x, y, z + 1.5 * s), 0.12 * s, 3.0 * s, '#8A6A4A')
+    for k in range(9):
+        a = k * 1.3; zz = z + 0.4 * s + k * 0.3 * s
+        o = esfera((x + math.cos(a) * 0.3 * s, y + math.sin(a) * 0.3 * s, zz), 0.22 * s, '#3E8A3A', (1, 0.35, 0.6), rough=0.4); o.rotation_euler = (0, 0, a)
+        if k % 3 == 1:
+            for p in range(5):
+                b = p / 5 * math.tau; esfera((x + math.cos(a) * 0.45 * s + math.cos(b) * 0.08 * s, y + math.sin(a) * 0.45 * s - 0.05 * s, zz + 0.1 * s + math.sin(b) * 0.08 * s), 0.07 * s, '#F2E27A', (1, 0.4, 1))
+        if k % 3 == 2:
+            for p in range(3): capsula((x + math.cos(a) * 0.4 * s + p * 0.06 * s, y + math.sin(a) * 0.4 * s, zz), (x + math.cos(a) * 0.4 * s + p * 0.06 * s, y + math.sin(a) * 0.4 * s, zz - 0.45 * s), 0.025 * s, '#4A7A2A' if p else '#3A2414')
+def mata_jitomate(loc, s=1.0):
+    x, y, z = loc
+    for k in range(3): cilindro((x - 0.3 * s + k * 0.3 * s, y, z + 0.8 * s), 0.025 * s, 1.6 * s, '#B9824A')
+    for k in range(14):
+        a = k * 2.1; zz = z + 0.3 * s + (k % 7) * 0.2 * s
+        esfera((x + math.cos(a) * 0.35 * s, y + math.sin(a) * 0.2 * s, zz), 0.2 * s, '#3E8A3A', (1, 0.6, 0.6), rough=0.7)
+    for k in range(6): jitomate((x + math.cos(k * 1.7) * 0.3 * s, y - 0.25 * s, z + 0.4 * s + (k % 3) * 0.35 * s), 0.13 * s)
+def canasta(loc, s=1.0, fruta='jitomate'):
+    x, y, z = loc
+    cilindro((x, y, z + 0.25 * s), 0.55 * s, 0.5 * s, '#C9A060', r2=0.65 * s, bevel=0.03)
+    bpy.ops.mesh.primitive_torus_add(major_radius=0.5 * s, minor_radius=0.04 * s, location=(x, y, z + 0.6 * s), rotation=(math.pi / 2, 0, 0)); _fin(bpy.context.object, mat('#A07A40', 0.7))
+    for k in range(8):
+        a = k / 8 * math.tau
+        if fruta == 'jitomate': jitomate((x + math.cos(a) * 0.3 * s, y + math.sin(a) * 0.3 * s, z + 0.55 * s), 0.16 * s)
+def laboratorio(loc=(0, 1.5, 0), s=1.0):
+    x, y, z = loc
+    caja((x, y + 1.5 * s, z + 2.4 * s), (4.0 * s, 0.1 * s, 1.6 * s), '#2E4A3A', 0.04)  # pizarrón
+    for k in range(5): capsula((x - 1.5 * s + k * 0.7 * s, y + 1.43 * s, z + 2.2 * s + (k % 2) * 0.3 * s), (x - 1.2 * s + k * 0.7 * s, y + 1.43 * s, z + 2.4 * s), 0.02 * s, '#F4F0E6')
+    caja((x, y, z + 1.0 * s), (3.6 * s, 1.0 * s, 0.1 * s), '#F2ECE0', 0.02); caja((x, y, z + 0.5 * s), (3.4 * s, 0.9 * s, 0.9 * s), '#7A5A44', 0.04)
+    cols = ['#7FE3FF', '#B6FF8A', '#FF7AA2', '#FFD45A']
+    for k in range(4):
+        xx = x - 1.2 * s + k * 0.8 * s
+        cilindro((xx, y, z + 1.25 * s), 0.18 * s, 0.4 * s, '#E8F4FF', r2=0.05 * s, rough=0.05)
+        cilindro((xx, y, z + 1.15 * s), 0.16 * s, 0.15 * s, cols[k], r2=0.12 * s, emit=1.5)
+def taller_tele(loc=(0, 1.2, 0), s=1.0):
+    x, y, z = loc
+    caja((x, y, z + 0.5 * s), (3.4 * s, 1.0 * s, 1.0 * s), '#8A5530', 0.04)
+    tele_vieja((x - 0.5 * s, y, z + 1.0 * s), 0.8 * s)
+    for k in range(4):
+        xx = x + 0.7 * s + k * 0.22 * s; cilindro((xx, y - 0.2 * s, z + 1.12 * s), 0.07 * s, 0.25 * s, '#FFB45A', emit=2.0, rough=0.1); cilindro((xx, y - 0.2 * s, z + 1.02 * s), 0.08 * s, 0.05 * s, '#3A3A3A')
+    caja((x + 1.2 * s, y + 0.2 * s, z + 1.25 * s), (0.5 * s, 0.4 * s, 0.5 * s), '#5A6A7A', 0.04)
