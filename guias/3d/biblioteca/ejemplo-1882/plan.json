@@ -1,0 +1,143 @@
+{
+ "audio": "mix.wav",
+ "timeline": "timeline.json",
+ "guion": "guion.json",
+ "salida": "demo-hibrido.mp4",
+ "escenas": [
+  {
+   "desde": 0,
+   "clip": "A/f%03d.png",
+   "clip_n": 24,
+   "clip_fps": 12,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.08
+    ],
+    "y": [
+     0,
+     -30
+    ]
+   },
+   "titulos": [
+    {
+     "texto": "1882 · MADRID",
+     "t0": 0.3,
+     "y": 300,
+     "fondo": "#F2B84B",
+     "tam": 86
+    },
+    {
+     "texto": "uvas y champán",
+     "t0": 2.6,
+     "y": 1150,
+     "fondo": "#F6F0E2",
+     "tam": 56,
+     "rot": 3
+    }
+   ]
+  },
+  {
+   "desde": 8.341166000000001,
+   "clip": "../diorama/clip/f%03d.png",
+   "clip_n": 48,
+   "clip_fps": 12,
+   "cam": {
+    "zoom": [
+     1.0,
+     1.12
+    ],
+    "y": [
+     0,
+     60
+    ]
+   },
+   "titulos": [
+    {
+     "texto": "PUERTA DEL SOL",
+     "t0": 0.1,
+     "t1": 2.4,
+     "y": 300,
+     "tam": 80
+    },
+    {
+     "texto": "¡PARA BURLARSE!",
+     "t0": 2.4,
+     "y": 300,
+     "fondo": "#E8718D",
+     "color": "#FFFFFF",
+     "tam": 86
+    }
+   ]
+  },
+  {
+   "desde": 14.848,
+   "fondo": "reloj.png",
+   "cam": {
+    "zoom": [
+     1.0,
+     1.15
+    ],
+    "y": [
+     0,
+     -80
+    ]
+   },
+   "titulos": [
+    {
+     "texto": "EL RELOJ: 1866",
+     "t0": 0.2,
+     "y": 300,
+     "fondo": "#F2B84B",
+     "tam": 86
+    }
+   ]
+  },
+  {
+   "desde": 19.405541,
+   "fondo": "tele.png",
+   "cam": {
+    "zoom": [
+     1.08,
+     1.0
+    ]
+   },
+   "titulos": [
+    {
+     "texto": "EN LA TELE: 1962",
+     "t0": 0.1,
+     "y": 300,
+     "fondo": "#3D7A74",
+     "color": "#FFFFFF",
+     "tam": 84
+    },
+    {
+     "texto": "¡DONG!",
+     "t0": 1.0,
+     "t1": 1.8,
+     "x": 300,
+     "y": 1150,
+     "tam": 70,
+     "rot": 6
+    },
+    {
+     "texto": "¡DONG!",
+     "t0": 2.0,
+     "t1": 2.8,
+     "x": 780,
+     "y": 1100,
+     "tam": 70,
+     "rot": -6
+    },
+    {
+     "texto": "¡DONG!",
+     "t0": 3.0,
+     "x": 540,
+     "y": 1180,
+     "tam": 70,
+     "rot": 4
+    }
+   ]
+  }
+ ]
+}

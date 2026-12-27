@@ -87,12 +87,17 @@ Aplica cuando Oscar PIDA un video 3D hecho en Blender. No cambia los videos diar
 Oscar pidió usar las herramientas de animación nuevas en los videos, variar el estilo y mejorar animaciones y dibujos.
 Aplica a TODOS los videos diarios (tema normal, saga, conmemoración y chistes).
 
-- **Herramienta:** carga la skill `animation-studio` (herramienta Skill) y sigue `guias/2d/README.md`. El ejemplo base
-  es `guias/2d/ejemplo-12-uvas/` (27 dic 2026). Ya no se hacen los videos con dibujos planos de PIL.
+- **Estilo principal: 3D juguete** (elegido por Oscar el 27 dic 2026, ver `guias/estilos.md`). Se hace con la biblioteca
+  `guias/3d/biblioteca/` (muñecos con caras y poses, utilería, escenarios) y el compositor `componer.py` (ver su README).
+  Híbrido: fondos 3D fijos con cámara que se mueve + clips 3D animados a 12 fps en el gancho y en 1-2 momentos clave.
+  Referencias: imágenes de Gemini que Oscar deja en Drive (`guias/gemini.md`). Lo que modeles nuevo, agrégalo a la
+  biblioteca para reutilizarlo.
+- **Estilos 2D de apoyo:** `animation-studio` (`guias/2d/README.md`) y las muestras de `guias/estilos/` (lotería, cómic,
+  vector con luz), para variar algún día o si el render 3D no alcanza. Ya no se hacen los videos con dibujos planos de PIL.
 - **La voz no cambia:** edge-tts con Jorge y las reglas de voz del prompt (`guias/2d/tts.py` y `audio.py`). El audio
   mezclado va como `out/music.wav` del proyecto. NUNCA uses las voces del engine (espeak, kokoro, piper, say).
-- **Estilo distinto cada día.** Anota en historial.md el estilo usado y no repitas el mismo dos días seguidos.
-  Guía por categoría (se puede variar):
+- **Variar dentro del 3D:** cambia escenario, paleta de luz y elenco cada día; anota en historial.md el estilo y escenario.
+  Si usas un estilo 2D, no repitas el mismo dos días seguidos. Guía 2D por categoría (se puede variar):
   | Categoría | Estilos |
   |---|---|
   | Historia de México | `paper` con tonos sepia, `watercolor` |

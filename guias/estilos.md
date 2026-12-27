@@ -27,5 +27,6 @@ Así un video de 70 s tarda alrededor de 1 hora de render. Los personajes y edif
 
 ## Archivos de la prueba
 
+- `guias/3d/biblioteca/` (biblioteca y compositor) y `guias/estilos/muestra-hibrido-1882.mp4` (prueba del método híbrido).
 - `guias/3d/diorama_1882.py`: escena 3D de juguete (edificio con reloj, adoquines, 4 personajes riéndose, luces, confeti, luna).
   Uso: `/tmp/venv3d/bin/python diorama_1882.py -- salida.png <tiempo_en_s> <ancho>`.
