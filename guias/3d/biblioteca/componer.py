@@ -11,11 +11,13 @@ plan.json:
                  "cam": {"zoom": [1.0, 1.1], "x": [0, 0], "y": [0, -40]},
                  "sprites": [{"png": "p.png", "x": 540, "y": 1300, "alto": 600, "anim": "rebote", "t0": 0.3}],
                  "titulos": [{"texto": "1882 · MADRID", "t0": 0.2, "t1": 99, "y": 300, "fondo": "#F2B84B", "color": "#2A2320", "tam": 90}] } ] }
+Muñecos de Gemini en "sprites": {"personaje": "carpeta o png", "x": 540, "y": 1330, "alto": 620} (ver gemini_personajes.py).
 Los tiempos t0/t1 de sprites y títulos son relativos al inicio de la escena.
 """
 import json, math, subprocess, sys, os
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
+import gemini_personajes
 W, H, FPS = 1080, 1920, 30
 FB = '/usr/share/fonts/opentype/inter/Inter-Black.otf'
 def F(n): return ImageFont.truetype(FB, n)
@@ -56,6 +58,7 @@ def camara(im, e, u):
     c = e.get('cam', {}); z = lerp(*c.get('zoom', [1.0, 1.06]), ease(u)); dx = lerp(*c.get('x', [0, 0]), ease(u)); dy = lerp(*c.get('y', [0, 0]), ease(u))
     iw, ih = im.size; k = max(W / iw, H / ih) * z
     cw, ch = W / k, H / k; cx = iw / 2 + dx / k; cy = ih / 2 + dy / k
+    cx = min(max(cx, cw / 2), iw - cw / 2); cy = min(max(cy, ch / 2), ih - ch / 2)
     box = (cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2)
     return im.resize((W, H), Image.BICUBIC, box=box)
 def sprite(fr, s, tl):
@@ -103,7 +106,7 @@ SH = WM.split()[3].filter(ImageFilter.GaussianBlur(4)); SHI = Image.new('RGBA', 
 def cuadro(t):
     i = max(k for k, e in enumerate(esc) if t >= e['desde'] or k == 0); e = esc[i]; tl = t - e['desde']; u = tl / max(0.1, e['hasta'] - e['desde'])
     fr = camara(fondo_de(e, tl), e, u).convert('RGBA')
-    for s in e.get('sprites', []): sprite(fr, s, tl)
+    for s in e.get('sprites', []): gemini_personajes.pega(fr, s, tl, base) if 'personaje' in s else sprite(fr, s, tl)
     for ti in e.get('titulos', []): titulo(fr, ti, tl)
     if i > 0 and tl < 0.18: fr = Image.blend(fr, Image.new('RGBA', (W, H), (255, 255, 255, 255)), (1 - tl / 0.18) * 0.7)  # destello en el corte
     subtitulos(fr, t); fr.alpha_composite(SHI); fr.alpha_composite(WM)

@@ -87,11 +87,29 @@ Aplica cuando Oscar PIDA un video 3D hecho en Blender. No cambia los videos diar
 Oscar pidió usar las herramientas de animación nuevas en los videos, variar el estilo y mejorar animaciones y dibujos.
 Aplica a TODOS los videos diarios (tema normal, saga, conmemoración y chistes).
 
-- **Estilo principal: 3D juguete** (elegido por Oscar el 27 dic 2026, ver `guias/estilos.md`). Se hace con la biblioteca
-  `guias/3d/biblioteca/` (muñecos con caras y poses, utilería, escenarios) y el compositor `componer.py` (ver su README).
-  Híbrido: fondos 3D fijos con cámara que se mueve + clips 3D animados a 12 fps en el gancho y en 1-2 momentos clave.
-  Referencias: imágenes de Gemini que Oscar deja en Drive (`guias/gemini.md`). Lo que modeles nuevo, agrégalo a la
-  biblioteca para reutilizarlo.
+- **Estilo principal: depende del tema y rota** (decidido por Oscar el 28 dic 2026). El material base son las imágenes y GIF
+  de Gemini que Oscar deja en Drive, usados tal cual (`guias/gemini.md`, `guias/3d/biblioteca/gemini_personajes.py` y
+  `componer.py`). Reglas de estilo (mandan sobre todo lo demás de esta sección y de `guias/` si fijan un solo estilo):
+  1. Guía por tema (se puede elegir otro si queda mejor): Navidad, fiestas y temas tiernos → plastilina; historia dramática,
+     tragedias, misterios → película dramática; leyendas y terror → suspenso nocturno o neón oscuro; historia de México ligera →
+     papel antiguo, lotería o cómic; videojuegos → pixel art o 3D retro de los 90; curiosidades y ciencia → juguete 3D, pizarrón
+     o vector con luz; Culiacán → acuarela cálida o diorama miniatura; religión → acuarela luminosa o vitral, con respeto;
+     chistes → caricatura toon o plastilina.
+  2. Rotación: el tema normal no repite el estilo del tema normal anterior (revisa historial.md). La saga lleva un solo estilo en
+     sus 6 episodios (la del 28 dic al 2 ene sigue en juguete 3D).
+  3. Mínimo 4 rasgos claros del estilo en cada video (plastilina: huellas de dedos, superficie irregular, utilería de plastilina,
+     12 fps, luz de maqueta; película dramática: luces y sombras fuertes, polvo/humo/lluvia, fondo desenfocado, grano, franjas
+     negras, cámara lenta, música tensa; pixel art: una sola cuadrícula, pocos colores, letra pixelada legible, sonidos retro;
+     toon: contorno grueso, aplastar y estirar, caras exageradas, líneas de movimiento). Títulos, transiciones y música en el
+     mismo estilo; subtítulos y marca siempre legibles.
+  4. Con qué se hace: a) imágenes y GIF de Gemini en Drive que ya tengan ese estilo; b) si no hay, créalo ese día (Blender para
+     plastilina, juguete, diorama, 3D retro o película dramática; animation-studio o `guias/estilos/` para toon, papel, acuarela,
+     pizarrón, pixel, neón, lotería, cómic o vector); c) para mañana, en `proximos.md` va el estilo de cada tema y el prompt
+     COMPLETO de cada imagen (reemplazan el texto "juguete de vinilo" de `guias/gemini.md`, pero conservan fondo, formato y
+     márgenes), con "Usa estos prompts tal cual" al inicio. Los paquetes que ya están en Drive se usan con el estilo que traen.
+     No mezclar estilos que choquen.
+  5. Revisión: cuadros de cada escena; si el estilo no se reconoce a simple vista, agrega detalles antes del video completo.
+  6. Registro: en historial.md "ESTILO: nombre" y con qué se hizo; decirle a Oscar qué estilo llevó cada video y por qué.
 - **Estilos 2D de apoyo:** `animation-studio` (`guias/2d/README.md`) y las muestras de `guias/estilos/` (lotería, cómic,
   vector con luz), para variar algún día o si el render 3D no alcanza. Ya no se hacen los videos con dibujos planos de PIL.
 - **La voz no cambia:** edge-tts con Jorge y las reglas de voz del prompt (`guias/2d/tts.py` y `audio.py`). El audio
