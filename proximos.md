@@ -1,88 +1,96 @@
-# Paquete de mañana: jueves 31 de diciembre de 2026
+# Paquete de mañana: viernes 1 de enero de 2027
 
 **Usa estos prompts tal cual.** (Reemplazan el texto "juguete de vinilo" de `guias/gemini.md`; el fondo, el formato y los
-márgenes son los mismos.) Nombra cada imagen `2026-12-31 tema - qué es` (por ejemplo
-`2026-12-31 callejon del beso - carmen en el balcon.png`) y déjala en `ElRorey referencias` (personajes / escenarios).
-Cada personaje: primero con fondo liso para animar el GIF; después la misma imagen en PNG con fondo transparente.
+márgenes son los mismos.) Nombra cada imagen `2027-01-01 tema - qué es` (por ejemplo `2027-01-01 culiacan - familia paseando.png`)
+y déjala en `ElRorey referencias` (personajes / escenarios). Cada personaje: primero con fondo liso para animar el GIF;
+después la misma imagen en PNG con fondo transparente.
 
 Resumen de mañana:
 | Video | Hora | Estilo | ¿Falta paquete? |
 |---|---|---|---|
-| Tema normal (Leyendas y misterios): la leyenda del Callejón del Beso, Guanajuato | 9:30 pm | **Suspenso nocturno (cuento ilustrado de noche)** | **Sí: hacer los 6 de abajo** |
-| Saga ep. 4: el jitomate | 8:30 pm | Juguete 3D (estilo fijo de la saga) | **Casi todo**: ya está `vendedora de jitomates.png`; falta su GIF, 2 personajes y 3 escenarios |
-| Conmemoración | — | — | El 31 de diciembre no tiene un "Día de…" popular en México; la Nochevieja ya va en los dos videos |
+| Tema normal (Culiacán, recomendaciones): planes para el primer fin de semana de 2027 en Culiacán | 6:00 pm | **Acuarela cálida** | Sí: 3 personajes y 3 escenarios |
+| Conmemoración: Año Nuevo — ¿de dónde vienen los propósitos de Año Nuevo? | 8:30 am | **Plastilina** (fiesta) | Sí: 2 personajes y 2 escenarios |
+| Saga ep. 5: la píldora anticonceptiva (Luis Ernesto Miramontes, 1951) | 8:30 pm | Juguete 3D (estilo fijo de la saga) | Sí: 2 personajes y 2 escenarios |
 
-Por qué suspenso nocturno: es Leyendas, el tema normal de hoy (30 dic) fue pizarrón y el anterior 3D retro de los 90; una
-leyenda romántica y trágica de noche pide luna, faroles y sombras, sin terror gráfico. Rasgos que debe llevar el video:
-luz de luna azul y faroles ámbar, niebla baja, sombras largas, viñeta oscura, velas que parpadean, títulos con letra
-antigua y brillo de vela, música lenta de guitarra/campanitas graves.
+Por qué estos estilos: el tema normal de hoy (31 dic) fue suspenso nocturno; Culiacán pide acuarela cálida (guía por tema) y
+no repite. El Año Nuevo es fiesta: plastilina. La saga sigue en juguete 3D hasta el sábado 2 de enero.
 
 ---
 
-## 1. Tema normal — La leyenda del Callejón del Beso (Leyendas y misterios, 9:30 pm)
+## 1. Tema normal — Planes para el primer fin de semana del año en Culiacán (6:00 pm)
 
-Gancho: "En Guanajuato hay un callejón tan angosto que dos enamorados se podían besar de balcón a balcón."
+Gancho: "¿No sabes qué hacer este primer fin de semana del año en Culiacán? Aquí van planes baratos y en familia."
+Lugares a VERIFICAR mañana con búsqueda web (que existan, estén abiertos el 1-3 ene y el precio actual; sin reseñas
+inventadas ni logos): Jardín Botánico de Culiacán (entrada gratuita según guías; su recorrido nocturno de luces puede
+seguir en enero: confirmar fechas y precio), Centro de Ciencias de Sinaloa (museo y planetario; guías dan $60-80, confirmar
+horario de fin de semana), Malecón Nuevo / Parque Las Riberas (caminar o andar en bici al atardecer), y un clásico del
+Centro (Catedral y Plazuela Obregón). No repetir lo del 25 dic (Parque 87, Zoológico, MASIN) ni lo del 11 dic.
 
-Datos ya revisados (verifícalos otra vez el día del video):
-- El Callejón del Beso está en el centro de la ciudad de Guanajuato; en su parte más angosta mide unos 68 cm, y los
-  balcones de las dos casas casi se tocan (México Desconocido, Periódico Correo 18 dic 2026, Lonely Planet).
-- La leyenda: Carmen, hija de un hombre rico y estricto, y Luis, un joven minero pobre. El padre la encerró para que no lo
-  viera; Luis rentó la casa de enfrente y se veían balcón a balcón. Final trágico (el padre los descubre); contarlo SIN
-  violencia: "la historia termina en tragedia", "Luis solo alcanzó a besar su mano".
-- Los nombres y el final cambian según quién la cuente (en otra versión son doña Ana y Carlos): decirlo así.
-- Tradición de hoy: las parejas se besan en el tercer escalón; dicen que trae años de felicidad (unas fuentes dicen 7,
-  otras 15; si no se confirma una sola cifra, decir "años de buena suerte").
-- No hay pruebas de que Carmen y Luis hayan existido: es leyenda.
-Fuentes: México Desconocido ("La leyenda del Callejón del Beso"), Periódico Correo (18 dic 2026), USC Folklore Archives.
+Rasgos del estilo acuarela cálida que debe llevar el video: manchas de agua y bordes que se corren, papel con textura,
+luz de atardecer naranja-rosa, colores cálidos (naranja, amarillo, verde suave), títulos con brocha, música de guitarra alegre.
 
-### Personajes (inventados; nada de actores ni personas reales)
-
-1. **Carmen en el balcón** — Joven del siglo XVIII inventada, vestido largo color vino, rebozo oscuro, cabello recogido
-   con flor, sostiene una vela encendida, recargada en un balcón de herrería. Animación: la vela parpadea y ella suspira y sonríe.
-   > Joven mexicana inventada del siglo XVIII con vestido largo color vino, rebozo oscuro y una flor en el cabello recogido, sostiene una vela encendida con las dos manos y mira con ternura hacia un lado. Ilustración de cuento de suspenso nocturno, luz cálida de vela en su cara y luz de luna azul fría en la orilla, colores profundos azul y ámbar, formas redondeadas y simpáticas, cabeza grande y cuerpo pequeño, acabado suave tipo render 3D estilizado. Fondo verde salvia liso y uniforme, formato horizontal 16:9, cuerpo completo, centrado y con mucho margen, sin sombra en el fondo, sin texto ni logos.
-   (Fondo verde salvia porque lleva rebozo oscuro azulado.)
-
-2. **Luis, el minero** — Joven minero inventado, sombrero de palma, camisa de manta, faja roja, lámpara de aceite de
-   minero en la mano, mirando hacia arriba enamorado. Animación: levanta la lámpara y saluda hacia arriba.
-   > Joven minero mexicano inventado del siglo XVIII, sombrero de palma, camisa de manta blanca, faja roja, pantalón café, sostiene en alto una lámpara de aceite encendida y mira hacia arriba enamorado. Ilustración de cuento de suspenso nocturno, luz cálida de la lámpara en su cara y luz de luna azul fría en la orilla, colores profundos azul y ámbar, formas redondeadas y simpáticas, cabeza grande y cuerpo pequeño, acabado suave tipo render 3D estilizado. Fondo azul cielo liso y uniforme, formato horizontal 16:9, cuerpo completo, centrado y con mucho margen, sin sombra en el fondo, sin texto ni logos.
-
-3. **El papá estricto** — Señor rico inventado del siglo XVIII, levita negra, chaleco dorado, bigote canoso, bastón,
-   cara de enojo exagerada y cómica (nada de armas). Animación: frunce el ceño y golpea el piso con el bastón.
-   > Señor rico inventado del siglo XVIII con levita negra, chaleco dorado, bigote canoso y bastón de madera, cara de enojo exagerada y cómica, brazos cruzados. Ilustración de cuento de suspenso nocturno, luz de luna azul fría y un toque de luz ámbar, colores profundos, formas redondeadas y simpáticas, cabeza grande y cuerpo pequeño, acabado suave tipo render 3D estilizado. Fondo azul cielo liso y uniforme, formato horizontal 16:9, cuerpo completo, centrado y con mucho margen, sin sombra en el fondo, sin texto ni logos.
+### Personajes (inventados; nada de personas reales)
+1. **Familia culichi paseando** — Papá con gorra y playera, mamá con blusa floreada, niño en bici; sonrientes. Animación: el niño pedalea y saludan.
+   > Familia mexicana inventada de Culiacán paseando, papá con gorra y playera azul, mamá con blusa floreada y bolsa, niño de 8 años en bicicleta pequeña, todos sonrientes. Ilustración estilo acuarela cálida, manchas de agua suaves, bordes de pintura que se corren, textura de papel de acuarela, luz de atardecer dorada, colores cálidos naranja, amarillo y verde suave, formas redondeadas y simpáticas, cabeza grande y cuerpo pequeño. Fondo azul cielo liso y uniforme, formato horizontal 16:9, cuerpo completo, centrado y con mucho margen, sin sombra en el fondo, sin texto ni logos.
+2. **Niña exploradora de ciencia** — Niña de 10 años con lentes, overol y un telescopio de juguete, mirando hacia arriba asombrada. Animación: apunta el telescopio y abre la boca de asombro.
+   > Niña mexicana inventada de 10 años con lentes redondos, trenzas, overol de mezclilla, sostiene un telescopio de juguete y mira hacia arriba asombrada. Ilustración estilo acuarela cálida, manchas de agua suaves, bordes de pintura que se corren, textura de papel de acuarela, luz cálida, colores cálidos y alegres, formas redondeadas y simpáticas, cabeza grande y cuerpo pequeño. Fondo verde salvia liso y uniforme, formato horizontal 16:9, cuerpo completo, centrado y con mucho margen, sin sombra en el fondo, sin texto ni logos.
+   (Fondo verde salvia porque lleva mezclilla azul.)
+3. **Abuelo culichi con sombrero** — 70 años, bigote blanco, sombrero de palma, camisa a cuadros, con un raspado de colores en la mano. Animación: prueba el raspado y sonríe.
+   > Abuelo mexicano inventado de 70 años, bigote blanco, sombrero de palma, camisa a cuadros roja y huaraches, sostiene un raspado de colores en vaso y sonríe. Ilustración estilo acuarela cálida, manchas de agua suaves, bordes de pintura que se corren, textura de papel de acuarela, luz de atardecer dorada, colores cálidos, formas redondeadas y simpáticas, cabeza grande y cuerpo pequeño. Fondo azul cielo liso y uniforme, formato horizontal 16:9, cuerpo completo, centrado y con mucho margen, sin sombra en el fondo, sin texto ni logos.
 
 ### Escenarios (vertical 9:16, piso despejado al centro)
-
-1. **El callejón angosto de noche** — Dos casas coloniales de colores con balcones de herrería casi pegados, luna llena arriba.
-   > Callejón colonial mexicano muy angosto de noche, dos casas de colores con balcones de herrería casi tocándose en lo alto, macetas con flores, luna llena entre los techos, faroles ámbar en las paredes, niebla ligera en el piso empedrado. Ilustración de cuento de suspenso nocturno, luz de luna azul y faroles cálidos, sombras largas, colores profundos azul y ámbar, acabado suave tipo render 3D estilizado, vista ligeramente desde abajo, piso despejado al centro para poner un personaje encima, formato vertical 9:16, sin texto, sin logotipos, sin personas.
-
-2. **Calles de Guanajuato de noche** — Casas de colores en la ladera, callecitas empedradas, faroles.
-   > Ciudad colonial mexicana en una cañada de noche, casas de colores apiladas en la ladera, callecitas empedradas con escalones y faroles encendidos, cúpula de iglesia a lo lejos, cielo azul oscuro con estrellas. Ilustración de cuento de suspenso nocturno, luz de luna azul y faroles cálidos, sombras largas, niebla ligera, colores profundos azul y ámbar, acabado suave tipo render 3D estilizado, vista ligeramente desde arriba, piso despejado al centro para poner un personaje encima, formato vertical 9:16, sin texto, sin logotipos, sin personas.
-
-3. **Los escalones del callejón** — Tres escalones de piedra con faroles y pétalos de rosa (para la tradición del tercer escalón y el cierre).
-   > Escalones de piedra de un callejón colonial mexicano de noche, el tercer escalón iluminado por un farol cálido, pétalos de rosa y velas pequeñas en las orillas, balcones de herrería arriba, luna llena. Ilustración de cuento de suspenso nocturno, luz de luna azul y faroles cálidos, colores profundos azul y ámbar, ambiente romántico y misterioso, acabado suave tipo render 3D estilizado, vista de frente ligeramente desde abajo, piso despejado al centro para poner un personaje encima, formato vertical 9:16, sin texto, sin logotipos, sin personas.
+1. **Malecón junto al río al atardecer**
+   > Malecón con andador junto a un río ancho en una ciudad del norte de México al atardecer, palmeras, bancas, árboles verdes, cielo naranja y rosa reflejado en el agua. Ilustración estilo acuarela cálida, manchas de agua suaves, bordes que se corren, textura de papel, colores cálidos naranja, rosa y verde suave, vista ligeramente desde arriba, piso despejado al centro para poner un personaje encima, formato vertical 9:16, sin texto, sin logotipos, sin personas.
+2. **Jardín botánico con senderos**
+   > Jardín botánico tropical con senderos de tierra, plantas grandes, cactus, árboles con flores rosas y una pequeña fuente, luz dorada de la tarde. Ilustración estilo acuarela cálida, manchas de agua suaves, bordes que se corren, textura de papel, colores verdes y cálidos, vista ligeramente desde arriba, piso despejado al centro para poner un personaje encima, formato vertical 9:16, sin texto, sin logotipos, sin personas.
+3. **Plaza con catedral de cantera**
+   > Plaza de una ciudad mexicana con kiosco, árboles, bancas y al fondo una catedral de cantera clara con dos torres, cielo azul con nubes, luz cálida. Ilustración estilo acuarela cálida, manchas de agua suaves, bordes que se corren, textura de papel, colores cálidos, vista ligeramente desde arriba, piso despejado al centro para poner un personaje encima, formato vertical 9:16, sin texto, sin logotipos, sin personas.
 
 ---
 
-## 2. Saga ep. 4 — El jitomate (8:30 pm, juguete 3D como toda la saga)
+## 2. Conmemoración — Año Nuevo: ¿de dónde vienen los propósitos? (8:30 am)
 
-Ya está en Drive: `2026-12-31 jitomate - vendedora de jitomates.png`. Falta (usa el texto de `guias/gemini.md` de juguete
-de vinilo, que es el estilo fijo de esta saga):
-- **GIF de la vendedora** (la misma imagen con fondo azul cielo liso, animada: levanta un jitomate y sonríe).
-- **Jitomate con carita** — Jitomate rojo redondo con ojos grandes, boquita sonriente, bracitos y piernitas y su
-  corona verde de hojitas. Animación: brinca y saluda. Texto final del prompt: el de personajes de `guias/gemini.md`.
-- **Noble europeo asustado** (inventado, siglo XVII) — Señor con gorguera blanca, jubón morado y sombrero con pluma,
-  mirando un jitomate con cara de susto y la mano en la boca. Texto final: el de personajes. (Fondo azul cielo.)
-- **Escenario: chinampa con matas de jitomate** — Chinampa del Valle de México con matas de jitomate llenas de frutos rojos,
-  milpa y canal de agua, volcanes al fondo. Texto final: el de escenarios.
-- **Escenario: comedor de un palacio europeo** — Mesa larga con mantel, candelabros y un frutero con jitomates de adorno
-  (que nadie come). Texto final: el de escenarios.
-- **Escenario: cocina antigua de Nápoles** — Horno de leña, mesa de madera con masa, jitomates y albahaca, ventana al mar.
-  Sin marcas ni letreros. Texto final: el de escenarios.
+Gancho: "Hace unos cuatro mil años alguien ya hacía propósitos de Año Nuevo… y se los prometía a sus dioses."
+Datos a verificar mañana: los babilonios celebraban el año nuevo (fiesta Akitu, en primavera) y prometían a sus dioses
+pagar deudas y devolver lo prestado; los romanos hacían promesas al dios Jano (enero) — OJO: Jano ya salió el 30 dic, mencionarlo
+solo de pasada; en el siglo XVIII John Wesley y los "servicios de renovación del pacto" (verificar); hoy los propósitos más
+comunes (hacer ejercicio, ahorrar…) y que muchos se abandonan en las primeras semanas (dar cifra solo si hay fuente seria).
+Cierre: "¿Cuál es tu propósito para 2027? Escríbelo y etiqueta a quien te va a ayudar a cumplirlo. ¡Feliz Año Nuevo!"
+No repetir las 12 uvas (27 dic) ni "el año empezaba en marzo" (30 dic).
+Rasgos de plastilina: huellas de dedos, superficie irregular, utilería de plastilina (confeti, serpentinas, reloj), 12 fps, luz de maqueta.
 
-Datos a verificar el día del video: "jitomate" del náhuatl xitomatl; se domesticó en Mesoamérica; en Europa lo veían con
-desconfianza (pariente de la belladona; se cuenta que los platos de peltre con plomo hacían que "envenenara"); se usaba de
-adorno; primera receta italiana con salsa de jitomate hacia 1692 (Antonio Latini, Nápoles).
+### Personajes
+1. **Señor babilonio de plastilina** — Túnica larga azul y dorada, barba rizada, tablilla de barro en la mano. Animación: hace una reverencia y promete con la mano en el pecho.
+   > Señor inventado de la antigua Babilonia con túnica larga azul con bordes dorados, barba negra rizada, sandalias, sostiene una tablilla de barro y hace una promesa con la mano en el pecho. Figura de plastilina hecha a mano, huellas de dedos visibles, superficie irregular, colores vivos, luz suave de maqueta, formas redondeadas y simpáticas, cabeza grande y cuerpo pequeño. Fondo verde salvia liso y uniforme, formato horizontal 16:9, cuerpo completo, centrado y con mucho margen, sin sombra en el fondo, sin texto ni logos.
+2. **Niño de plastilina con lista de propósitos** — Gorrito de fiesta, espantasuegras y una lista larga. Animación: sopla el espantasuegras y brinca.
+   > Niño mexicano inventado de 9 años con gorrito de fiesta, playera roja y una lista de papel muy larga que le llega al piso, sopla un espantasuegras y brinca feliz. Figura de plastilina hecha a mano, huellas de dedos visibles, superficie irregular, colores vivos, luz suave de maqueta, formas redondeadas y simpáticas, cabeza grande y cuerpo pequeño. Fondo azul cielo liso y uniforme, formato horizontal 16:9, cuerpo completo, centrado y con mucho margen, sin sombra en el fondo, sin texto ni logos.
 
-## Nota para el viernes 1 de enero
-Saga ep. 5 (la píldora, Luis Ernesto Miramontes, 1951) y tema normal de Culiacán (recomendaciones): sin paquete todavía;
-se escribirán mañana.
+### Escenarios
+1. **Templo babilonio de plastilina** — Zigurat escalonado de barro, palmeras, río.
+   > Zigurat escalonado de la antigua Babilonia hecho de plastilina color arena, palmeras, un río azul, cielo de atardecer, huellas de dedos visibles y superficie irregular, utilería de plastilina, luz suave de maqueta, colores vivos, vista ligeramente desde arriba, piso despejado al centro para poner un personaje encima, formato vertical 9:16, sin texto, sin logotipos, sin personas.
+2. **Sala mexicana en fiesta de Año Nuevo** — Mesa con uvas, reloj de pared marcando las 12, serpentinas y confeti.
+   > Sala mexicana en fiesta de Año Nuevo hecha de plastilina, mesa con platón de uvas, reloj de pared marcando las doce, serpentinas, globos dorados y confeti, huellas de dedos visibles y superficie irregular, luz cálida de maqueta, colores vivos, vista ligeramente desde arriba, piso despejado al centro para poner un personaje encima, formato vertical 9:16, sin texto, sin logotipos, sin personas.
+
+---
+
+## 3. Saga ep. 5 — La píldora anticonceptiva (8:30 pm, juguete 3D)
+
+Usa el texto de `guias/gemini.md` de juguete de vinilo (estilo fijo de la saga). Tono científico y neutral.
+Datos ya revisados hoy (verifícalos otra vez): el 15 de octubre de 1951, en los laboratorios Syntex de la Ciudad de México,
+el químico mexicano Luis Ernesto Miramontes, de 26 años y todavía estudiante de la UNAM (becario), sintetizó la noretisterona,
+la progestina de una de las primeras píldoras anticonceptivas (trabajó con Carl Djerassi y George Rosenkranz; él mismo
+escribió que aisló los primeros cristales el 11 de octubre). Fuentes: Gaceta UNAM, Science News, Wikipedia (Luis E. Miramontes).
+Sin retratos de Miramontes ni de nadie real.
+
+### Personajes (texto final: el de personajes de `guias/gemini.md`)
+1. **Químico joven inventado de los años 50** — Bata blanca, lentes de pasta, peinado de raya, sostiene un matraz con líquido y mira unos cristales. Animación: levanta el matraz y sonríe sorprendido. (Fondo azul cielo.)
+2. **Molécula con carita** — Bolitas de colores unidas por palitos (como modelo de química), con ojos grandes y sonrisa, bracitos. Animación: brinca y saluda.
+
+### Escenarios (texto final: el de escenarios de `guias/gemini.md`)
+1. **Laboratorio de química de los años 50** — Mesas con matraces, tubos de ensayo, mechero, pizarrón con fórmulas genéricas (sin texto legible), ventanas con luz. Sin logos ni letreros.
+2. **Calle de la Ciudad de México de los años 50** — Edificios art déco, autos redondos de la época sin marcas, árboles, tranvía.
+
+## Nota para el sábado 2 de enero
+Saga ep. 6 (final): la TV a color de Guillermo González Camarena (patente de 1940, a los 23 años; verificar lo de la
+universidad de Chicago) — cierre "¿Qué saga quieren la próxima semana?". Sábado también lleva Culiacán historia (7 pm) y
+chistes (5 pm): sin paquete todavía; se escriben mañana.
