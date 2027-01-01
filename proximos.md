@@ -1,96 +1,82 @@
-# Paquete de mañana: viernes 1 de enero de 2027
+# Paquete de mañana: sábado 2 de enero de 2027
 
-**Usa estos prompts tal cual.** (Reemplazan el texto "juguete de vinilo" de `guias/gemini.md`; el fondo, el formato y los
-márgenes son los mismos.) Nombra cada imagen `2027-01-01 tema - qué es` (por ejemplo `2027-01-01 culiacan - familia paseando.png`)
-y déjala en `ElRorey referencias` (personajes / escenarios). Cada personaje: primero con fondo liso para animar el GIF;
-después la misma imagen en PNG con fondo transparente.
+**Usa estos prompts tal cual.** (Reemplazan el texto "juguete de vinilo" de `guias/gemini.md` salvo en la saga; el fondo, el
+formato y los márgenes son los mismos.) Nombra cada imagen `2027-01-02 tema - qué es` (por ejemplo
+`2027-01-02 catedral - obispo con planos.png`) y déjala en `ElRorey referencias` (personajes / escenarios). Cada personaje:
+primero con fondo liso para animar el GIF; después la misma imagen en PNG con fondo transparente.
+
+⚠️ El 1 de enero NO llegó ningún paquete a Drive (ni Culiacán, ni Año Nuevo, ni la saga): los tres videos se hicieron con
+animation-studio y la biblioteca 3D. Si puedes, sube las imágenes de mañana antes de las 6 am (hora de Culiacán).
 
 Resumen de mañana:
 | Video | Hora | Estilo | ¿Falta paquete? |
 |---|---|---|---|
-| Tema normal (Culiacán, recomendaciones): planes para el primer fin de semana de 2027 en Culiacán | 6:00 pm | **Acuarela cálida** | Sí: 3 personajes y 3 escenarios |
-| Conmemoración: Año Nuevo — ¿de dónde vienen los propósitos de Año Nuevo? | 8:30 am | **Plastilina** (fiesta) | Sí: 2 personajes y 2 escenarios |
-| Saga ep. 5: la píldora anticonceptiva (Luis Ernesto Miramontes, 1951) | 8:30 pm | Juguete 3D (estilo fijo de la saga) | Sí: 2 personajes y 2 escenarios |
-
-Por qué estos estilos: el tema normal de hoy (31 dic) fue suspenso nocturno; Culiacán pide acuarela cálida (guía por tema) y
-no repite. El Año Nuevo es fiesta: plastilina. La saga sigue en juguete 3D hasta el sábado 2 de enero.
+| Chistes | 5:00 pm | — | **NO HACER**: ya hay un video de chistes ("Duelo de honrados", creado el 31 dic) programado en Buffer para el sáb 2 ene 5:00 pm en TikTok y Facebook. Ojo: Buffer dice que ese video dura 9.6 s (menos de los 62 s de la regla). |
+| Tema normal (Culiacán historia): la Catedral de Culiacán tardó 43 años en construirse | 7:00 pm | **Diorama miniatura** (el viernes fue acuarela cálida) | Sí: 3 personajes y 3 escenarios |
+| Saga ep. 6 (FINAL): la TV a color de Guillermo González Camarena | 8:30 pm | Juguete 3D (estilo fijo de la saga) | Sí: 2 personajes y 2 escenarios |
 
 ---
 
-## 1. Tema normal — Planes para el primer fin de semana del año en Culiacán (6:00 pm)
+## 1. Tema normal — La Catedral de Culiacán tardó 43 años en hacerse (7:00 pm, diorama miniatura)
 
-Gancho: "¿No sabes qué hacer este primer fin de semana del año en Culiacán? Aquí van planes baratos y en familia."
-Lugares a VERIFICAR mañana con búsqueda web (que existan, estén abiertos el 1-3 ene y el precio actual; sin reseñas
-inventadas ni logos): Jardín Botánico de Culiacán (entrada gratuita según guías; su recorrido nocturno de luces puede
-seguir en enero: confirmar fechas y precio), Centro de Ciencias de Sinaloa (museo y planetario; guías dan $60-80, confirmar
-horario de fin de semana), Malecón Nuevo / Parque Las Riberas (caminar o andar en bici al atardecer), y un clásico del
-Centro (Catedral y Plazuela Obregón). No repetir lo del 25 dic (Parque 87, Zoológico, MASIN) ni lo del 11 dic.
-
-Rasgos del estilo acuarela cálida que debe llevar el video: manchas de agua y bordes que se corren, papel con textura,
-luz de atardecer naranja-rosa, colores cálidos (naranja, amarillo, verde suave), títulos con brocha, música de guitarra alegre.
+Gancho: "La catedral de Culiacán tardó 43 años en terminarse… y en ese tiempo pasó de todo."
+Datos revisados el 1 ene (verifícalos otra vez): la obra empezó en mayo de 1842 (unas fuentes dicen 12 y otras 22 de mayo:
+decir "en mayo de 1842"), autorizada por el obispo Lázaro de la Garza y Ballesteros, séptimo obispo de Sonora y Sinaloa;
+se detuvo varias veces: el obispo se fue en 1850 al ser nombrado arzobispo de México y las guerras de Reforma también la
+frenaron; la terminó y abrió al culto el obispo José de Jesús Uriarte en 1885, 43 años después; es neoclásica, de dos torres,
+dedicada a Nuestra Señora del Rosario, y sustituyó a la vieja parroquia de la villa; el retablo principal se cambió en 1956;
+se dice que en 1975 fue elevada a basílica (verificar con una fuente seria antes de decirlo).
+Fuentes: Wikipedia "Culiacán Cathedral", TusBuenasNoticias (2017 y 2022). Tono orgulloso y respetuoso. Es historia de la
+ciudad, no video religioso (no cuenta para el límite de 2), pero sin burlas ni temas de fe.
+Cierre: "¿Ya la visitaste? Etiqueta a alguien con quien irías. Sígueme en ElRorey."
+Rasgos de diorama miniatura: maqueta vista desde arriba, desenfoque arriba y abajo (efecto tilt-shift), figuritas pequeñas,
+colores vivos, luz de sol suave, árboles de maqueta.
 
 ### Personajes (inventados; nada de personas reales)
-1. **Familia culichi paseando** — Papá con gorra y playera, mamá con blusa floreada, niño en bici; sonrientes. Animación: el niño pedalea y saludan.
-   > Familia mexicana inventada de Culiacán paseando, papá con gorra y playera azul, mamá con blusa floreada y bolsa, niño de 8 años en bicicleta pequeña, todos sonrientes. Ilustración estilo acuarela cálida, manchas de agua suaves, bordes de pintura que se corren, textura de papel de acuarela, luz de atardecer dorada, colores cálidos naranja, amarillo y verde suave, formas redondeadas y simpáticas, cabeza grande y cuerpo pequeño. Fondo azul cielo liso y uniforme, formato horizontal 16:9, cuerpo completo, centrado y con mucho margen, sin sombra en el fondo, sin texto ni logos.
-2. **Niña exploradora de ciencia** — Niña de 10 años con lentes, overol y un telescopio de juguete, mirando hacia arriba asombrada. Animación: apunta el telescopio y abre la boca de asombro.
-   > Niña mexicana inventada de 10 años con lentes redondos, trenzas, overol de mezclilla, sostiene un telescopio de juguete y mira hacia arriba asombrada. Ilustración estilo acuarela cálida, manchas de agua suaves, bordes de pintura que se corren, textura de papel de acuarela, luz cálida, colores cálidos y alegres, formas redondeadas y simpáticas, cabeza grande y cuerpo pequeño. Fondo verde salvia liso y uniforme, formato horizontal 16:9, cuerpo completo, centrado y con mucho margen, sin sombra en el fondo, sin texto ni logos.
-   (Fondo verde salvia porque lleva mezclilla azul.)
-3. **Abuelo culichi con sombrero** — 70 años, bigote blanco, sombrero de palma, camisa a cuadros, con un raspado de colores en la mano. Animación: prueba el raspado y sonríe.
-   > Abuelo mexicano inventado de 70 años, bigote blanco, sombrero de palma, camisa a cuadros roja y huaraches, sostiene un raspado de colores en vaso y sonríe. Ilustración estilo acuarela cálida, manchas de agua suaves, bordes de pintura que se corren, textura de papel de acuarela, luz de atardecer dorada, colores cálidos, formas redondeadas y simpáticas, cabeza grande y cuerpo pequeño. Fondo azul cielo liso y uniforme, formato horizontal 16:9, cuerpo completo, centrado y con mucho margen, sin sombra en el fondo, sin texto ni logos.
+1. **Obispo inventado del siglo XIX con planos** — Sotana morada, cruz sencilla al pecho, planos enrollados bajo el brazo. Animación: desenrolla los planos y señala.
+   > Obispo inventado del siglo XIX con sotana morada, faja morada, cruz sencilla de madera al pecho, sostiene planos de papel enrollados y señala hacia arriba, expresión amable. Figura de diorama miniatura pintada a mano, estilo maqueta de escala, colores vivos, luz suave de sol, formas redondeadas y simpáticas, cabeza grande y cuerpo pequeño. Fondo azul cielo liso y uniforme, formato horizontal 16:9, cuerpo completo, centrado y con mucho margen, sin sombra en el fondo, sin texto ni logos.
+2. **Albañil de 1850 con cantera** — Camisa de manta, sombrero de palma, paliacate rojo, carga un bloque de cantera rosa. Animación: levanta el bloque, se limpia el sudor.
+   > Albañil mexicano inventado de 1850 con camisa y calzón de manta, sombrero de palma, paliacate rojo al cuello y huaraches, carga un bloque de cantera rosa en el hombro. Figura de diorama miniatura pintada a mano, estilo maqueta de escala, colores vivos, luz suave de sol, formas redondeadas y simpáticas, cabeza grande y cuerpo pequeño. Fondo azul cielo liso y uniforme, formato horizontal 16:9, cuerpo completo, centrado y con mucho margen, sin sombra en el fondo, sin texto ni logos.
+3. **Campana con carita** — Campana de bronce con ojos grandes y sonrisa. Animación: se balancea y "tilín".
+   > Campana de bronce antigua con carita simpática, ojos grandes y sonrisa, pequeños bracitos, colgada de un travesaño de madera. Figura de diorama miniatura pintada a mano, estilo maqueta de escala, colores vivos, luz suave de sol, formas redondeadas. Fondo azul cielo liso y uniforme, formato horizontal 16:9, centrado y con mucho margen, sin sombra en el fondo, sin texto ni logos.
 
 ### Escenarios (vertical 9:16, piso despejado al centro)
-1. **Malecón junto al río al atardecer**
-   > Malecón con andador junto a un río ancho en una ciudad del norte de México al atardecer, palmeras, bancas, árboles verdes, cielo naranja y rosa reflejado en el agua. Ilustración estilo acuarela cálida, manchas de agua suaves, bordes que se corren, textura de papel, colores cálidos naranja, rosa y verde suave, vista ligeramente desde arriba, piso despejado al centro para poner un personaje encima, formato vertical 9:16, sin texto, sin logotipos, sin personas.
-2. **Jardín botánico con senderos**
-   > Jardín botánico tropical con senderos de tierra, plantas grandes, cactus, árboles con flores rosas y una pequeña fuente, luz dorada de la tarde. Ilustración estilo acuarela cálida, manchas de agua suaves, bordes que se corren, textura de papel, colores verdes y cálidos, vista ligeramente desde arriba, piso despejado al centro para poner un personaje encima, formato vertical 9:16, sin texto, sin logotipos, sin personas.
-3. **Plaza con catedral de cantera**
-   > Plaza de una ciudad mexicana con kiosco, árboles, bancas y al fondo una catedral de cantera clara con dos torres, cielo azul con nubes, luz cálida. Ilustración estilo acuarela cálida, manchas de agua suaves, bordes que se corren, textura de papel, colores cálidos, vista ligeramente desde arriba, piso despejado al centro para poner un personaje encima, formato vertical 9:16, sin texto, sin logotipos, sin personas.
+1. **Obra de la catedral en 1842** — andamios de madera, muros a medio levantar, bloques de cantera.
+   > Diorama miniatura de la construcción de una iglesia neoclásica en una villa mexicana del siglo XIX, muros de cantera a medio levantar, andamios de madera, bloques de piedra rosa, carretas, palmeras y casas de adobe alrededor, cielo azul, estilo maqueta de escala con efecto tilt-shift, colores vivos, vista ligeramente desde arriba, piso despejado al centro para poner un personaje encima, formato vertical 9:16, sin texto, sin logotipos, sin personas.
+2. **La catedral terminada en 1885** — dos torres, plaza con árboles y kiosco.
+   > Diorama miniatura de una catedral neoclásica de cantera clara con dos torres esbeltas, frente a una plaza con árboles, bancas y kiosco, en una ciudad del norte de México en 1885, carruajes, cielo azul con nubes, estilo maqueta de escala con efecto tilt-shift, colores vivos, vista ligeramente desde arriba, piso despejado al centro para poner un personaje encima, formato vertical 9:16, sin texto, sin logotipos, sin personas.
+3. **La catedral hoy de noche** — iluminada, plaza con gente de maqueta a lo lejos (sin caras).
+   > Diorama miniatura de una catedral neoclásica de dos torres iluminada de noche con luz cálida, plaza moderna con árboles y faroles, cielo azul oscuro con estrellas, estilo maqueta de escala con efecto tilt-shift, colores vivos, vista ligeramente desde arriba, piso despejado al centro para poner un personaje encima, formato vertical 9:16, sin texto, sin logotipos, sin personas.
 
 ---
 
-## 2. Conmemoración — Año Nuevo: ¿de dónde vienen los propósitos? (8:30 am)
+## 2. Saga ep. 6 (FINAL) — La TV a color (8:30 pm, juguete 3D)
 
-Gancho: "Hace unos cuatro mil años alguien ya hacía propósitos de Año Nuevo… y se los prometía a sus dioses."
-Datos a verificar mañana: los babilonios celebraban el año nuevo (fiesta Akitu, en primavera) y prometían a sus dioses
-pagar deudas y devolver lo prestado; los romanos hacían promesas al dios Jano (enero) — OJO: Jano ya salió el 30 dic, mencionarlo
-solo de pasada; en el siglo XVIII John Wesley y los "servicios de renovación del pacto" (verificar); hoy los propósitos más
-comunes (hacer ejercicio, ahorrar…) y que muchos se abandonan en las primeras semanas (dar cifra solo si hay fuente seria).
-Cierre: "¿Cuál es tu propósito para 2027? Escríbelo y etiqueta a quien te va a ayudar a cumplirlo. ¡Feliz Año Nuevo!"
-No repetir las 12 uvas (27 dic) ni "el año empezaba en marzo" (30 dic).
-Rasgos de plastilina: huellas de dedos, superficie irregular, utilería de plastilina (confeti, serpentinas, reloj), 12 fps, luz de maqueta.
+Usa el texto de `guias/gemini.md` de juguete de vinilo (estilo fijo de la saga). Encabezado igual al de la serie
+(papel picado + franja verde SAGA + píldora roja "EPISODIO 6").
+Datos revisados el 1 ene (verifícalos otra vez): Guillermo González Camarena (Guadalajara, 1917) obtuvo en agosto de 1940,
+a los 23 años, la patente mexicana de su "Sistema tricromático de secuencia de campos" (filtros de los tres colores primarios
+en un disco giratorio); en Estados Unidos la patente se aprobó en 1942 (unas fuentes dicen 1940: decir "poco después");
+de niño armaba juguetes eléctricos y a los 12 años ya hacía transmisores (verificar). Lo de la universidad de Chicago NO se
+confirmó: no usarlo. Sin retrato de González Camarena (inventor inventado de los años 40, sin parecido).
+Cierre: "Así termina la saga. ¿Qué saga quieren la próxima semana? Sígueme en ElRorey."
+Fuentes: Gaceta UNAM, Expansión (2024), revista Leka (UASLP).
 
 ### Personajes
-1. **Señor babilonio de plastilina** — Túnica larga azul y dorada, barba rizada, tablilla de barro en la mano. Animación: hace una reverencia y promete con la mano en el pecho.
-   > Señor inventado de la antigua Babilonia con túnica larga azul con bordes dorados, barba negra rizada, sandalias, sostiene una tablilla de barro y hace una promesa con la mano en el pecho. Figura de plastilina hecha a mano, huellas de dedos visibles, superficie irregular, colores vivos, luz suave de maqueta, formas redondeadas y simpáticas, cabeza grande y cuerpo pequeño. Fondo verde salvia liso y uniforme, formato horizontal 16:9, cuerpo completo, centrado y con mucho margen, sin sombra en el fondo, sin texto ni logos.
-2. **Niño de plastilina con lista de propósitos** — Gorrito de fiesta, espantasuegras y una lista larga. Animación: sopla el espantasuegras y brinca.
-   > Niño mexicano inventado de 9 años con gorrito de fiesta, playera roja y una lista de papel muy larga que le llega al piso, sopla un espantasuegras y brinca feliz. Figura de plastilina hecha a mano, huellas de dedos visibles, superficie irregular, colores vivos, luz suave de maqueta, formas redondeadas y simpáticas, cabeza grande y cuerpo pequeño. Fondo azul cielo liso y uniforme, formato horizontal 16:9, cuerpo completo, centrado y con mucho margen, sin sombra en el fondo, sin texto ni logos.
+1. **Inventor joven inventado de los años 40** — Camisa blanca remangada, tirantes, lentes redondos, desarmador en la mano y un disco de colores (rojo, verde, azul). Animación: gira el disco y sonríe.
+   > Inventor joven mexicano inventado de los años 40, camisa blanca remangada, tirantes cafés, pantalón gris, lentes redondos, sostiene un disco giratorio con filtros rojo, verde y azul y un desarmador, sonrisa orgullosa. Estilo juguete de vinilo 3D, formas redondeadas y materiales semi-mate, cabeza grande y cuerpo pequeño. Fondo azul cielo liso y uniforme, formato horizontal 16:9, cuerpo completo, centrado y con mucho margen, sin sombra en el fondo, sin texto ni logos.
+2. **Tele antigua con carita** — Televisor de madera de los años 40 con pantalla redonda, ojos y sonrisa, la pantalla cambia de gris a colores. Animación: parpadea y su pantalla se llena de colores.
+   > Televisor antiguo de los años 40 con gabinete de madera y pantalla redonda, con carita simpática de ojos grandes y sonrisa, la pantalla muestra franjas de colores rojo, verde y azul, patitas cortas. Estilo juguete de vinilo 3D, formas redondeadas y materiales semi-mate. Fondo azul cielo liso y uniforme, formato horizontal 16:9, centrado y con mucho margen, sin sombra en el fondo, sin texto ni logos.
 
 ### Escenarios
-1. **Templo babilonio de plastilina** — Zigurat escalonado de barro, palmeras, río.
-   > Zigurat escalonado de la antigua Babilonia hecho de plastilina color arena, palmeras, un río azul, cielo de atardecer, huellas de dedos visibles y superficie irregular, utilería de plastilina, luz suave de maqueta, colores vivos, vista ligeramente desde arriba, piso despejado al centro para poner un personaje encima, formato vertical 9:16, sin texto, sin logotipos, sin personas.
-2. **Sala mexicana en fiesta de Año Nuevo** — Mesa con uvas, reloj de pared marcando las 12, serpentinas y confeti.
-   > Sala mexicana en fiesta de Año Nuevo hecha de plastilina, mesa con platón de uvas, reloj de pared marcando las doce, serpentinas, globos dorados y confeti, huellas de dedos visibles y superficie irregular, luz cálida de maqueta, colores vivos, vista ligeramente desde arriba, piso despejado al centro para poner un personaje encima, formato vertical 9:16, sin texto, sin logotipos, sin personas.
+1. **Taller de electrónica de los años 40**
+   > Taller de electrónica de los años 40 con mesa de madera, bulbos encendidos, cables, soldador, un disco de colores rojo, verde y azul, herramientas y una ventana con luz de tarde. Diorama 3D estilo juguete de vinilo, formas redondeadas y materiales semi-mate, iluminación suave cinematográfica, colores vivos, vista ligeramente desde arriba, piso despejado al centro para poner un personaje encima, formato vertical 9:16, sin texto, sin logotipos, sin personas.
+2. **Sala mexicana de los años 60 con tele a color**
+   > Sala mexicana de los años 60 con sillón, tapete, lámpara de pie y una televisión de madera encendida con imagen de franjas de colores, luz cálida. Diorama 3D estilo juguete de vinilo, formas redondeadas y materiales semi-mate, iluminación suave cinematográfica, colores vivos, vista ligeramente desde arriba, piso despejado al centro para poner un personaje encima, formato vertical 9:16, sin texto, sin logotipos, sin personas.
 
 ---
 
-## 3. Saga ep. 5 — La píldora anticonceptiva (8:30 pm, juguete 3D)
-
-Usa el texto de `guias/gemini.md` de juguete de vinilo (estilo fijo de la saga). Tono científico y neutral.
-Datos ya revisados hoy (verifícalos otra vez): el 15 de octubre de 1951, en los laboratorios Syntex de la Ciudad de México,
-el químico mexicano Luis Ernesto Miramontes, de 26 años y todavía estudiante de la UNAM (becario), sintetizó la noretisterona,
-la progestina de una de las primeras píldoras anticonceptivas (trabajó con Carl Djerassi y George Rosenkranz; él mismo
-escribió que aisló los primeros cristales el 11 de octubre). Fuentes: Gaceta UNAM, Science News, Wikipedia (Luis E. Miramontes).
-Sin retratos de Miramontes ni de nadie real.
-
-### Personajes (texto final: el de personajes de `guias/gemini.md`)
-1. **Químico joven inventado de los años 50** — Bata blanca, lentes de pasta, peinado de raya, sostiene un matraz con líquido y mira unos cristales. Animación: levanta el matraz y sonríe sorprendido. (Fondo azul cielo.)
-2. **Molécula con carita** — Bolitas de colores unidas por palitos (como modelo de química), con ojos grandes y sonrisa, bracitos. Animación: brinca y saluda.
-
-### Escenarios (texto final: el de escenarios de `guias/gemini.md`)
-1. **Laboratorio de química de los años 50** — Mesas con matraces, tubos de ensayo, mechero, pizarrón con fórmulas genéricas (sin texto legible), ventanas con luz. Sin logos ni letreros.
-2. **Calle de la Ciudad de México de los años 50** — Edificios art déco, autos redondos de la época sin marcas, árboles, tranvía.
-
-## Nota para el sábado 2 de enero
-Saga ep. 6 (final): la TV a color de Guillermo González Camarena (patente de 1940, a los 23 años; verificar lo de la
-universidad de Chicago) — cierre "¿Qué saga quieren la próxima semana?". Sábado también lleva Culiacán historia (7 pm) y
-chistes (5 pm): sin paquete todavía; se escriben mañana.
+## Nota para el domingo 3 de enero
+Domingo: religión (9 am) — 3 ene 2027 es la Epifanía del Señor (en México se celebra el domingo entre el 2 y el 8 de enero;
+verificar). Tema sugerido: los Reyes Magos en el Evangelio de Mateo (Torres Amat): la Biblia no dice que fueran tres ni reyes.
+Estilo: acuarela luminosa o vitral. También toca elegir la saga de la semana del 4 al 9 ene, la limpieza semanal y el reporte.
