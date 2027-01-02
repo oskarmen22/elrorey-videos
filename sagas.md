@@ -12,7 +12,9 @@ ESTÉTICA DE LA SERIE (usar igual en los 6): fondo rosa mexicano a morado con pa
 3. Mié 30 — La vainilla: la cultivaban los totonacas (Papantla, Veracruz); fuera de México no daba fruto por falta de su abeja polinizadora, hasta que Edmond Albius, un niño esclavizado de 12 años en la isla Reunión, inventó en 1841 la polinización a mano. ✅ hecho (67.7 s; se dijo "unos doce años" y que lo de la melipona hoy se duda)
 4. Jue 31 — El jitomate: del náhuatl "xitomatl"; en Europa por mucho tiempo lo creyeron venenoso y lo usaban de adorno; sin él no habría salsa de la pizza italiana. ✅ hecho (69.5 s; lo del plomo de los platos se dijo como posible mito; escenarios 3D de Blender porque solo llegó la vendedora)
 5. Vie 1 ene — La píldora anticonceptiva: el químico mexicano Luis Ernesto Miramontes sintetizó la noretisterona en 1951 (a los 26 años), en los laboratorios Syntex de la Ciudad de México. Tono científico y neutral. ✅ hecho (se dijo "15 de octubre" y que en sus notas él escribió que aisló los cristales el 11; lo del Salón de la Fama de Inventores no se usó por falta de fuente oficial)
-6. Sáb 2 ene (final) — La TV a color: Guillermo González Camarena patentó su sistema tricromático en 1940, a los 23 años; lo de la universidad de Chicago NO se confirmó el 1 ene: no usarlo. Cierre: "¿Qué saga quieren la próxima semana?".
+6. Sáb 2 ene (final) — La TV a color: Guillermo González Camarena patentó su sistema tricromático en 1940, a los 23 años; lo de la universidad de Chicago NO se confirmó el 1 ene: no usarlo. Cierre: "¿Qué saga quieren la próxima semana?". ✅ hecho (68.5 s; patente mexicana de agosto de 1940 a los 23 años; EE. UU. 1942; disco rojo, verde y azul; de niño juguetes eléctricos y a los 12 años su primer transmisor; en 1952 fundó un canal cuyas siglas llevan sus iniciales (XHGC) y en 1963 fue la primera estación de México en transmitir a color)
+
+✅ SAGA TERMINADA el 2 ene 2027.
 (Verifica cada dato con búsqueda web el día del episodio; si algo no se confirma, cámbialo por otro dato verificado.)
 
 ## Saga anterior
